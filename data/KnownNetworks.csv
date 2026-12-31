@@ -1,0 +1,5 @@
+IPAddress,Name,Type,Country
+192.0.2.10,Head office internet (Southampton),Corporate,United Kingdom
+192.0.2.20,Corporate VPN gateway (hosted in Amsterdam),Corporate VPN,Netherlands
+192.0.2.30,Bristol depot internet,Corporate,United Kingdom
+192.0.2.40,Felixstowe depot internet,Corporate,United Kingdom
