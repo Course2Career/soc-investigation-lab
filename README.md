@@ -32,6 +32,6 @@ Also in `data`: **harbourside-capture.pcap**, 25 minutes of fictional network tr
 
 The investigation cases, hints and answers are on the course page, not in this repository.
 
-## Licence
+## Copyright
 
-Created by Course2Career (Course Correct Ltd) for training. You may use it for personal learning.
+© 2026 Course Correct Ltd (Course2Career). All rights reserved. For personal learning by enrolled Course2Career students only. Not for redistribution, republishing or use in any other course or product. See [LICENSE](LICENSE).
