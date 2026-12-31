@@ -1,0 +1,284 @@
+HostName,IPAddress,AssetType,InternetFacing,BusinessCriticality,FindingID,Title,Severity,CVSS,KnownExploited,ExploitLikelihoodPct,Port,FirstSeen,Solution
+HBL-FW-VPN01,192.0.2.20,VPN appliance,Yes,High,HBL-F-1001,VPN appliance remote code execution (pre-authentication),Critical,9.8,Yes,94.1,443,2026-11-12,Upgrade the VPN appliance firmware to the vendor fixed release
+HBL-FW-VPN01,192.0.2.20,VPN appliance,Yes,High,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-01,Disable TLS 1.0 and 1.1
+HBL-SRV-WEB01,192.0.2.70,Windows Server,Yes,High,HBL-F-1002,Web application framework remote code execution,Critical,9.8,Yes,90.7,443,2026-11-20,Upgrade the framework to the fixed version
+HBL-SRV-WEB01,192.0.2.70,Windows Server,Yes,High,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-01,Disable TLS 1.0 and 1.1
+HBL-SRV-WEB01,192.0.2.70,Windows Server,Yes,High,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-06-14,Install a certificate from a trusted CA
+HBL-SRV-MAIL01,192.0.2.80,Windows Server,Yes,High,HBL-F-1003,Mail server authentication bypass,High,8.1,Yes,62.3,443,2026-11-03,Apply the cumulative security update
+HBL-SRV-MAIL01,192.0.2.80,Windows Server,Yes,High,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-01,Disable TLS 1.0 and 1.1
+HBL-SRV-TEST02,10.20.9.12,Linux Server,No,Low,HBL-F-1007,Test web server deserialisation remote code execution,Critical,10.0,No,0.4,8080,2026-10-02,Upgrade or decommission the test service
+HBL-SRV-TEST02,10.20.9.12,Linux Server,No,Low,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-10-02,Install a certificate from a trusted CA
+HBL-SRV-SQL01,10.20.0.30,Windows Server,No,High,HBL-F-1006,Database server outdated patch level,High,7.2,No,4.1,1433,2026-09-19,Apply the latest cumulative update
+HBL-SRV-TMS,10.20.0.15,Windows Server,No,High,HBL-F-1014,Remote Desktop exposed without NLA,High,7.5,No,5.6,3389,2026-07-22,Enable Network Level Authentication
+HBL-SRV-DC01,10.20.0.10,Windows Server,No,High,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-15,Apply the security update or disable the spooler where not needed
+HBL-SRV-DC01,10.20.0.10,Windows Server,No,High,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-05-01,Require SMB signing
+HBL-SRV-TMS,10.20.0.15,Windows Server,No,High,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-15,Apply the security update or disable the spooler where not needed
+HBL-SRV-TMS,10.20.0.15,Windows Server,No,High,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-05-01,Require SMB signing
+HBL-SRV-FS01,10.20.0.21,Windows Server,No,High,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-15,Apply the security update or disable the spooler where not needed
+HBL-SRV-FS01,10.20.0.21,Windows Server,No,High,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-05-01,Require SMB signing
+HBL-SRV-SQL01,10.20.0.30,Windows Server,No,High,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-15,Apply the security update or disable the spooler where not needed
+HBL-SRV-SQL01,10.20.0.30,Windows Server,No,High,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-05-01,Require SMB signing
+HBL-SRV-FS01,10.20.0.21,Windows Server,No,High,HBL-F-1004,SMBv1 remote code execution,Critical,8.8,Yes,97.2,445,2026-09-30,Disable SMBv1 and apply the security update
+HBL-SRV-TMS,10.20.0.15,Windows Server,No,High,HBL-F-1004,SMBv1 remote code execution,Critical,8.8,Yes,97.2,445,2026-09-30,Disable SMBv1 and apply the security update
+HBL-LT-007,10.20.1.26,Windows Laptop,No,Medium,HBL-F-1004,SMBv1 remote code execution,Critical,8.8,Yes,97.2,445,2026-09-30,Disable SMBv1 and apply the security update
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1004,SMBv1 remote code execution,Critical,8.8,Yes,97.2,445,2026-09-30,Disable SMBv1 and apply the security update
+HBL-LT-033,10.20.1.52,Windows Laptop,No,Medium,HBL-F-1004,SMBv1 remote code execution,Critical,8.8,Yes,97.2,445,2026-09-30,Disable SMBv1 and apply the security update
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1004,SMBv1 remote code execution,Critical,8.8,Yes,97.2,445,2026-09-30,Disable SMBv1 and apply the security update
+HBL-PRN-01,10.20.5.10,Printer,No,Low,HBL-F-1011,Printer default admin password,High,7.5,No,1.5,80,2026-04-04,Change the default password
+HBL-PRN-01,10.20.5.10,Printer,No,Low,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-04,Disable TLS 1.0 and 1.1
+HBL-PRN-02,10.20.5.11,Printer,No,Low,HBL-F-1011,Printer default admin password,High,7.5,No,1.5,80,2026-04-04,Change the default password
+HBL-PRN-02,10.20.5.11,Printer,No,Low,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-04,Disable TLS 1.0 and 1.1
+HBL-LT-001,10.20.1.20,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-02,Apply Office updates
+HBL-LT-001,10.20.1.20,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-13,Require SMB signing
+HBL-LT-001,10.20.1.20,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-09-15,Apply the security update or disable the spooler where not needed
+HBL-LT-001,10.20.1.20,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-03-14,Disable TLS 1.0 and 1.1
+HBL-LT-002,10.20.1.21,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-21,Require SMB signing
+HBL-LT-002,10.20.1.21,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-02,Apply the security update or disable the spooler where not needed
+HBL-LT-003,10.20.1.22,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-13,Update the browser
+HBL-LT-003,10.20.1.22,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-19,Apply Office updates
+HBL-LT-003,10.20.1.22,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-24,Require SMB signing
+HBL-LT-003,10.20.1.22,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-06-23,Apply the security update or disable the spooler where not needed
+HBL-LT-003,10.20.1.22,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-05-15,Install a certificate from a trusted CA
+HBL-LT-003,10.20.1.22,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-07-08,Disable TLS 1.0 and 1.1
+HBL-LT-004,10.20.1.23,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-09,Update the browser
+HBL-LT-004,10.20.1.23,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-12,Apply Office updates
+HBL-LT-004,10.20.1.23,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-08-09,Require SMB signing
+HBL-LT-004,10.20.1.23,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-07,Apply the security update or disable the spooler where not needed
+HBL-LT-004,10.20.1.23,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-17,Disable TLS 1.0 and 1.1
+HBL-LT-004,10.20.1.23,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-08-10,Install a certificate from a trusted CA
+HBL-LT-005,10.20.1.24,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-22,Update the browser
+HBL-LT-005,10.20.1.24,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-01,Apply Office updates
+HBL-LT-005,10.20.1.24,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-08,Require SMB signing
+HBL-LT-005,10.20.1.24,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-06-08,Apply the security update or disable the spooler where not needed
+HBL-LT-005,10.20.1.24,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-05-25,Install a certificate from a trusted CA
+HBL-LT-006,10.20.1.25,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-20,Apply Office updates
+HBL-LT-006,10.20.1.25,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-22,Require SMB signing
+HBL-LT-006,10.20.1.25,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-15,Apply the security update or disable the spooler where not needed
+HBL-LT-006,10.20.1.25,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-08-08,Install a certificate from a trusted CA
+HBL-LT-007,10.20.1.26,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-16,Update the browser
+HBL-LT-007,10.20.1.26,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-07-11,Apply Office updates
+HBL-LT-007,10.20.1.26,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-09-23,Require SMB signing
+HBL-LT-007,10.20.1.26,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-28,Apply the security update or disable the spooler where not needed
+HBL-LT-007,10.20.1.26,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-07-24,Install a certificate from a trusted CA
+HBL-LT-008,10.20.1.27,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-13,Update the browser
+HBL-LT-008,10.20.1.27,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-07-18,Apply Office updates
+HBL-LT-008,10.20.1.27,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-08,Require SMB signing
+HBL-LT-008,10.20.1.27,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-10-09,Disable TLS 1.0 and 1.1
+HBL-LT-009,10.20.1.28,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-09-18,Update the browser
+HBL-LT-009,10.20.1.28,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-17,Apply Office updates
+HBL-LT-009,10.20.1.28,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-12,Require SMB signing
+HBL-LT-009,10.20.1.28,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-25,Apply the security update or disable the spooler where not needed
+HBL-LT-010,10.20.1.29,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-28,Update the browser
+HBL-LT-010,10.20.1.29,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-02,Apply Office updates
+HBL-LT-010,10.20.1.29,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-08-19,Require SMB signing
+HBL-LT-010,10.20.1.29,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-04,Apply the security update or disable the spooler where not needed
+HBL-LT-010,10.20.1.29,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-04-03,Install a certificate from a trusted CA
+HBL-LT-010,10.20.1.29,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-11-26,Disable TLS 1.0 and 1.1
+HBL-LT-011,10.20.1.30,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-23,Update the browser
+HBL-LT-011,10.20.1.30,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-23,Apply Office updates
+HBL-LT-011,10.20.1.30,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-17,Require SMB signing
+HBL-LT-011,10.20.1.30,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-06-01,Apply the security update or disable the spooler where not needed
+HBL-LT-011,10.20.1.30,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-26,Disable TLS 1.0 and 1.1
+HBL-LT-011,10.20.1.30,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-04-12,Install a certificate from a trusted CA
+HBL-LT-012,10.20.1.31,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-09-26,Update the browser
+HBL-LT-012,10.20.1.31,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-14,Apply Office updates
+HBL-LT-012,10.20.1.31,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-04,Require SMB signing
+HBL-LT-012,10.20.1.31,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-22,Apply the security update or disable the spooler where not needed
+HBL-LT-012,10.20.1.31,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-04-05,Install a certificate from a trusted CA
+HBL-LT-013,10.20.1.32,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-10,Apply Office updates
+HBL-LT-013,10.20.1.32,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-28,Require SMB signing
+HBL-LT-013,10.20.1.32,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-15,Apply the security update or disable the spooler where not needed
+HBL-LT-013,10.20.1.32,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-08-03,Install a certificate from a trusted CA
+HBL-LT-013,10.20.1.32,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-03-04,Disable TLS 1.0 and 1.1
+HBL-LT-014,10.20.1.33,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-09-16,Update the browser
+HBL-LT-014,10.20.1.33,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-09-04,Apply Office updates
+HBL-LT-014,10.20.1.33,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-22,Require SMB signing
+HBL-LT-014,10.20.1.33,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-08,Apply the security update or disable the spooler where not needed
+HBL-LT-014,10.20.1.33,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-06-08,Disable TLS 1.0 and 1.1
+HBL-LT-015,10.20.1.34,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-09-22,Update the browser
+HBL-LT-015,10.20.1.34,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-18,Apply Office updates
+HBL-LT-015,10.20.1.34,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-09-21,Require SMB signing
+HBL-LT-015,10.20.1.34,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-07,Apply the security update or disable the spooler where not needed
+HBL-LT-015,10.20.1.34,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-15,Disable TLS 1.0 and 1.1
+HBL-LT-016,10.20.1.35,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-25,Update the browser
+HBL-LT-016,10.20.1.35,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-02,Apply Office updates
+HBL-LT-016,10.20.1.35,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-02,Apply the security update or disable the spooler where not needed
+HBL-LT-016,10.20.1.35,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-03-28,Install a certificate from a trusted CA
+HBL-LT-017,10.20.1.36,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-06,Update the browser
+HBL-LT-017,10.20.1.36,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-13,Apply Office updates
+HBL-LT-017,10.20.1.36,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-02,Require SMB signing
+HBL-LT-017,10.20.1.36,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-02,Apply the security update or disable the spooler where not needed
+HBL-LT-017,10.20.1.36,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-23,Disable TLS 1.0 and 1.1
+HBL-LT-017,10.20.1.36,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-06-18,Install a certificate from a trusted CA
+HBL-LT-018,10.20.1.37,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-10-19,Update the browser
+HBL-LT-018,10.20.1.37,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-01,Apply Office updates
+HBL-LT-018,10.20.1.37,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-09-02,Require SMB signing
+HBL-LT-018,10.20.1.37,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-28,Disable TLS 1.0 and 1.1
+HBL-LT-018,10.20.1.37,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-05-19,Install a certificate from a trusted CA
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-16,Update the browser
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-12,Apply Office updates
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-28,Require SMB signing
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-22,Apply the security update or disable the spooler where not needed
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-10-14,Install a certificate from a trusted CA
+HBL-LT-019,10.20.1.38,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-10-01,Disable TLS 1.0 and 1.1
+HBL-LT-020,10.20.1.39,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-10-20,Update the browser
+HBL-LT-020,10.20.1.39,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-09-01,Apply Office updates
+HBL-LT-020,10.20.1.39,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-20,Require SMB signing
+HBL-LT-020,10.20.1.39,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-02,Apply the security update or disable the spooler where not needed
+HBL-LT-021,10.20.1.40,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-09,Update the browser
+HBL-LT-021,10.20.1.40,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-17,Apply Office updates
+HBL-LT-021,10.20.1.40,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-01,Require SMB signing
+HBL-LT-021,10.20.1.40,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-17,Apply the security update or disable the spooler where not needed
+HBL-LT-021,10.20.1.40,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-03-12,Install a certificate from a trusted CA
+HBL-LT-022,10.20.1.41,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-28,Update the browser
+HBL-LT-022,10.20.1.41,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-04,Apply Office updates
+HBL-LT-022,10.20.1.41,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-19,Require SMB signing
+HBL-LT-022,10.20.1.41,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-16,Apply the security update or disable the spooler where not needed
+HBL-LT-022,10.20.1.41,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-06-25,Install a certificate from a trusted CA
+HBL-LT-022,10.20.1.41,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-07-08,Disable TLS 1.0 and 1.1
+HBL-LT-023,10.20.1.42,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-14,Update the browser
+HBL-LT-023,10.20.1.42,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-18,Apply Office updates
+HBL-LT-023,10.20.1.42,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-19,Require SMB signing
+HBL-LT-023,10.20.1.42,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-18,Apply the security update or disable the spooler where not needed
+HBL-LT-023,10.20.1.42,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-08-20,Install a certificate from a trusted CA
+HBL-LT-023,10.20.1.42,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-06,Disable TLS 1.0 and 1.1
+HBL-LT-024,10.20.1.43,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-11,Apply Office updates
+HBL-LT-024,10.20.1.43,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-13,Require SMB signing
+HBL-LT-024,10.20.1.43,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-02,Apply the security update or disable the spooler where not needed
+HBL-LT-024,10.20.1.43,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-07-27,Disable TLS 1.0 and 1.1
+HBL-LT-024,10.20.1.43,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-08-28,Install a certificate from a trusted CA
+HBL-LT-025,10.20.1.44,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-27,Update the browser
+HBL-LT-025,10.20.1.44,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-06,Apply Office updates
+HBL-LT-025,10.20.1.44,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-22,Require SMB signing
+HBL-LT-025,10.20.1.44,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-03,Disable TLS 1.0 and 1.1
+HBL-LT-025,10.20.1.44,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-11-13,Install a certificate from a trusted CA
+HBL-LT-026,10.20.1.45,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-18,Update the browser
+HBL-LT-026,10.20.1.45,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-27,Apply Office updates
+HBL-LT-026,10.20.1.45,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-05,Require SMB signing
+HBL-LT-026,10.20.1.45,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-26,Apply the security update or disable the spooler where not needed
+HBL-LT-026,10.20.1.45,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-11-03,Install a certificate from a trusted CA
+HBL-LT-027,10.20.1.46,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-07,Update the browser
+HBL-LT-027,10.20.1.46,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-03,Apply Office updates
+HBL-LT-027,10.20.1.46,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-09-20,Require SMB signing
+HBL-LT-027,10.20.1.46,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-01,Apply the security update or disable the spooler where not needed
+HBL-LT-027,10.20.1.46,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-05-17,Disable TLS 1.0 and 1.1
+HBL-LT-028,10.20.1.47,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-11,Update the browser
+HBL-LT-028,10.20.1.47,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-07-14,Apply Office updates
+HBL-LT-028,10.20.1.47,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-11,Require SMB signing
+HBL-LT-028,10.20.1.47,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-16,Apply the security update or disable the spooler where not needed
+HBL-LT-028,10.20.1.47,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-07-05,Disable TLS 1.0 and 1.1
+HBL-LT-028,10.20.1.47,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-08-16,Install a certificate from a trusted CA
+HBL-LT-029,10.20.1.48,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-19,Update the browser
+HBL-LT-029,10.20.1.48,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-21,Apply Office updates
+HBL-LT-029,10.20.1.48,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-09,Require SMB signing
+HBL-LT-029,10.20.1.48,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-15,Apply the security update or disable the spooler where not needed
+HBL-LT-029,10.20.1.48,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-07-14,Install a certificate from a trusted CA
+HBL-LT-029,10.20.1.48,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-09-02,Disable TLS 1.0 and 1.1
+HBL-LT-030,10.20.1.49,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-08,Update the browser
+HBL-LT-030,10.20.1.49,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-04,Apply Office updates
+HBL-LT-030,10.20.1.49,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-28,Require SMB signing
+HBL-LT-030,10.20.1.49,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-06-12,Apply the security update or disable the spooler where not needed
+HBL-LT-030,10.20.1.49,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-04-24,Install a certificate from a trusted CA
+HBL-LT-030,10.20.1.49,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-07-05,Disable TLS 1.0 and 1.1
+HBL-LT-031,10.20.1.50,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-06,Update the browser
+HBL-LT-031,10.20.1.50,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-08,Apply Office updates
+HBL-LT-031,10.20.1.50,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-25,Require SMB signing
+HBL-LT-031,10.20.1.50,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-09-21,Apply the security update or disable the spooler where not needed
+HBL-LT-031,10.20.1.50,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-05-07,Install a certificate from a trusted CA
+HBL-LT-032,10.20.1.51,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-04,Update the browser
+HBL-LT-032,10.20.1.51,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-09-06,Apply Office updates
+HBL-LT-032,10.20.1.51,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-18,Require SMB signing
+HBL-LT-032,10.20.1.51,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-17,Apply the security update or disable the spooler where not needed
+HBL-LT-032,10.20.1.51,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-04-20,Install a certificate from a trusted CA
+HBL-LT-033,10.20.1.52,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-10-24,Update the browser
+HBL-LT-033,10.20.1.52,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-07-14,Apply Office updates
+HBL-LT-033,10.20.1.52,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-20,Require SMB signing
+HBL-LT-033,10.20.1.52,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-22,Apply the security update or disable the spooler where not needed
+HBL-LT-033,10.20.1.52,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-07-13,Install a certificate from a trusted CA
+HBL-LT-034,10.20.1.53,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-10-07,Update the browser
+HBL-LT-034,10.20.1.53,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-11-26,Apply Office updates
+HBL-LT-034,10.20.1.53,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-13,Require SMB signing
+HBL-LT-034,10.20.1.53,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-09-24,Apply the security update or disable the spooler where not needed
+HBL-LT-034,10.20.1.53,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-09-23,Install a certificate from a trusted CA
+HBL-LT-035,10.20.1.54,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-22,Update the browser
+HBL-LT-035,10.20.1.54,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-09-22,Apply Office updates
+HBL-LT-035,10.20.1.54,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-27,Require SMB signing
+HBL-LT-035,10.20.1.54,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-26,Apply the security update or disable the spooler where not needed
+HBL-LT-035,10.20.1.54,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-05-05,Disable TLS 1.0 and 1.1
+HBL-LT-036,10.20.1.55,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-14,Update the browser
+HBL-LT-036,10.20.1.55,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-16,Apply Office updates
+HBL-LT-036,10.20.1.55,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-27,Require SMB signing
+HBL-LT-036,10.20.1.55,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-06-05,Apply the security update or disable the spooler where not needed
+HBL-LT-036,10.20.1.55,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-22,Disable TLS 1.0 and 1.1
+HBL-LT-037,10.20.1.56,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-10-12,Update the browser
+HBL-LT-037,10.20.1.56,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-07-13,Apply Office updates
+HBL-LT-037,10.20.1.56,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-02,Require SMB signing
+HBL-LT-037,10.20.1.56,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-04,Apply the security update or disable the spooler where not needed
+HBL-LT-037,10.20.1.56,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-09-03,Disable TLS 1.0 and 1.1
+HBL-LT-038,10.20.1.57,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-06,Update the browser
+HBL-LT-038,10.20.1.57,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-17,Apply Office updates
+HBL-LT-038,10.20.1.57,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-08-07,Require SMB signing
+HBL-LT-038,10.20.1.57,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-06-20,Apply the security update or disable the spooler where not needed
+HBL-LT-038,10.20.1.57,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-07-11,Install a certificate from a trusted CA
+HBL-LT-038,10.20.1.57,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-05-27,Disable TLS 1.0 and 1.1
+HBL-LT-039,10.20.1.58,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-09-11,Update the browser
+HBL-LT-039,10.20.1.58,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-21,Apply Office updates
+HBL-LT-039,10.20.1.58,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-17,Require SMB signing
+HBL-LT-039,10.20.1.58,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-08,Apply the security update or disable the spooler where not needed
+HBL-LT-039,10.20.1.58,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-16,Disable TLS 1.0 and 1.1
+HBL-LT-039,10.20.1.58,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-05-27,Install a certificate from a trusted CA
+HBL-LT-040,10.20.1.59,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-26,Update the browser
+HBL-LT-040,10.20.1.59,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-17,Apply Office updates
+HBL-LT-040,10.20.1.59,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-09-13,Require SMB signing
+HBL-LT-040,10.20.1.59,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-10,Apply the security update or disable the spooler where not needed
+HBL-LT-040,10.20.1.59,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-05-22,Disable TLS 1.0 and 1.1
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-27,Update the browser
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-09,Apply Office updates
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-20,Require SMB signing
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-09-07,Apply the security update or disable the spooler where not needed
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-09-22,Disable TLS 1.0 and 1.1
+HBL-LT-041,10.20.1.60,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-05-27,Install a certificate from a trusted CA
+HBL-LT-042,10.20.1.61,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-27,Update the browser
+HBL-LT-042,10.20.1.61,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-16,Apply Office updates
+HBL-LT-042,10.20.1.61,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-08-22,Require SMB signing
+HBL-LT-042,10.20.1.61,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-11-28,Apply the security update or disable the spooler where not needed
+HBL-LT-042,10.20.1.61,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-04-15,Install a certificate from a trusted CA
+HBL-LT-043,10.20.1.62,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-15,Update the browser
+HBL-LT-043,10.20.1.62,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-02,Apply Office updates
+HBL-LT-043,10.20.1.62,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-22,Require SMB signing
+HBL-LT-043,10.20.1.62,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-07-12,Apply the security update or disable the spooler where not needed
+HBL-LT-043,10.20.1.62,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-04-26,Disable TLS 1.0 and 1.1
+HBL-LT-044,10.20.1.63,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-06-15,Update the browser
+HBL-LT-044,10.20.1.63,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-06-11,Apply Office updates
+HBL-LT-044,10.20.1.63,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-03,Require SMB signing
+HBL-LT-044,10.20.1.63,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-18,Apply the security update or disable the spooler where not needed
+HBL-LT-044,10.20.1.63,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-21,Disable TLS 1.0 and 1.1
+HBL-LT-044,10.20.1.63,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-03-22,Install a certificate from a trusted CA
+HBL-LT-045,10.20.1.64,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-08-23,Update the browser
+HBL-LT-045,10.20.1.64,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-08,Apply Office updates
+HBL-LT-045,10.20.1.64,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-16,Require SMB signing
+HBL-LT-045,10.20.1.64,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-10-18,Apply the security update or disable the spooler where not needed
+HBL-LT-045,10.20.1.64,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-03-12,Install a certificate from a trusted CA
+HBL-LT-046,10.20.1.65,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-09,Update the browser
+HBL-LT-046,10.20.1.65,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-09-09,Apply Office updates
+HBL-LT-046,10.20.1.65,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-11-11,Require SMB signing
+HBL-LT-046,10.20.1.65,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-08-10,Disable TLS 1.0 and 1.1
+HBL-LT-047,10.20.1.66,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-20,Update the browser
+HBL-LT-047,10.20.1.66,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-18,Apply Office updates
+HBL-LT-047,10.20.1.66,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-06-12,Require SMB signing
+HBL-LT-047,10.20.1.66,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-03,Apply the security update or disable the spooler where not needed
+HBL-LT-048,10.20.1.67,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-11-03,Update the browser
+HBL-LT-048,10.20.1.67,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-16,Apply Office updates
+HBL-LT-048,10.20.1.67,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-20,Require SMB signing
+HBL-LT-048,10.20.1.67,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-09-15,Apply the security update or disable the spooler where not needed
+HBL-LT-048,10.20.1.67,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-07-04,Install a certificate from a trusted CA
+HBL-LT-049,10.20.1.68,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-07-08,Update the browser
+HBL-LT-049,10.20.1.68,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-10-27,Apply Office updates
+HBL-LT-049,10.20.1.68,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-10-16,Require SMB signing
+HBL-LT-049,10.20.1.68,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-09-04,Apply the security update or disable the spooler where not needed
+HBL-LT-049,10.20.1.68,Windows Laptop,No,Medium,HBL-F-1009,Self-signed certificate,Medium,4.3,No,0.1,443,2026-11-01,Install a certificate from a trusted CA
+HBL-LT-050,10.20.1.69,Windows Laptop,No,Medium,HBL-F-1010,Browser out of date,High,8.8,No,2.2,0,2026-10-18,Update the browser
+HBL-LT-050,10.20.1.69,Windows Laptop,No,Medium,HBL-F-1012,Office suite outdated,High,7.8,No,3.0,0,2026-08-02,Apply Office updates
+HBL-LT-050,10.20.1.69,Windows Laptop,No,Medium,HBL-F-1013,SMB signing not required,Medium,5.9,No,1.0,445,2026-07-01,Require SMB signing
+HBL-LT-050,10.20.1.69,Windows Laptop,No,Medium,HBL-F-1005,Windows print spooler privilege escalation,High,7.8,Yes,85.0,0,2026-08-24,Apply the security update or disable the spooler where not needed
+HBL-LT-050,10.20.1.69,Windows Laptop,No,Medium,HBL-F-1008,TLS 1.0 and 1.1 enabled,Medium,5.3,No,0.9,443,2026-11-13,Disable TLS 1.0 and 1.1

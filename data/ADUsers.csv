@@ -1,0 +1,164 @@
+SamAccountName,DisplayName,Department,Enabled,LastLogonDate,PasswordLastSet,PasswordNeverExpires,MemberOf,HRStatus,HRLeaveDate,AccountType
+j.wilson,Jordan Wilson,Operations,True,2026-11-23,2026-10-09,False,Staff;Operations,Active,,User
+l.patel,Lewis Patel,Finance,True,2026-11-29,2026-10-21,False,Staff;Finance,Active,,User
+m.okafor,Michael Okafor,Customer Service,True,2026-11-11,2026-10-02,False,Staff;CustomerService,Active,,User
+r.hughes,Rachel Hughes,Sales,True,2026-11-10,2026-09-10,False,Staff;Sales,Leaving,2026-11-27,User
+a.khan,Aisha Khan,IT,True,2026-11-26,2026-09-30,False,Staff;IT;Domain Admins,Active,,User
+k.osei,Kwame Osei,Finance,True,2026-11-16,2026-11-06,False,Staff;Finance,Active,,User
+p.nair,Priya Nair,IT,True,2026-11-16,2026-11-10,False,Staff;IT;Security Readers,Active,,User
+t.reid,Tom Reid,IT,True,2026-11-16,2026-11-05,False,Staff;IT;Domain Admins,Active,,User
+l.hall,Lily Hall,Operations,True,2026-11-29,2026-11-10,False,Staff;Operations,Active,,User
+w.green,William Green,Operations,True,2026-11-25,2026-11-09,False,Staff;Operations,Active,,User
+p.jackson,Priya Jackson,IT,True,2026-11-21,2026-11-10,False,Staff;IT,Active,,User
+b.patel,Ben Patel,Finance,True,2026-11-30,2026-11-03,False,Staff;Finance,Active,,User
+j.green,James Green,Customer Service,True,2026-11-14,2026-09-11,False,Staff;CustomerService,Active,,User
+z.baker,Zara Baker,IT,True,2026-11-21,2026-11-12,False,Staff;IT,Active,,User
+t.harris,Thomas Harris,Finance,True,2026-11-17,2026-10-06,False,Staff;Finance,Active,,User
+z.wright,Zara Wright,Operations,True,2026-11-10,2026-11-16,False,Staff;Operations,Active,,User
+r.patel,Ruby Patel,HR,True,2026-11-13,2026-10-08,False,Staff;HR,Active,,User
+s.smith,Samuel Smith,Depot Bristol,True,2026-11-30,2026-11-19,False,Staff;DepotBristol,Active,,User
+i.walker,Ivy Walker,Customer Service,True,2026-11-13,2026-10-26,False,Staff;CustomerService,Active,,User
+c.clarke,Chloe Clarke,Operations,True,2026-11-29,2026-11-20,False,Staff;Operations,Active,,User
+e.wood,Ethan Wood,IT,True,2026-11-20,2026-09-28,False,Staff;IT,Active,,User
+l.brown,Leo Brown,Operations,True,2026-11-11,2026-10-23,False,Staff;Operations,Active,,User
+t.edwards,Tom Edwards,Sales,True,2026-11-20,2026-11-22,False,Staff;Sales,Active,,User
+c.evans,Charlie Evans,Operations,True,2026-11-17,2026-10-07,False,Staff;Operations,Active,,User
+e.morris,Emily Morris,Operations,True,2026-11-13,2026-09-25,False,Staff;Operations,Active,,User
+i.harris,Isla Harris,HR,True,2026-11-24,2026-11-08,False,Staff;HR,Active,,User
+o.ward,Oscar Ward,IT,True,2026-11-27,2026-10-15,False,Staff;IT,Active,,User
+a.jones,Amelia Jones,Depot Southampton,True,2026-11-19,2026-09-22,False,Staff;DepotSouthampton,Active,,User
+j.hart,Jack Hart,Depot Felixstowe,True,2026-11-11,2026-09-21,False,Staff;DepotFelixstowe,Active,,User
+b.wright,Ben Wright,Depot Southampton,True,2026-11-11,2026-11-12,False,Staff;DepotSouthampton,Active,,User
+c.jones,Chloe Jones,Customer Service,True,2026-11-29,2026-09-07,False,Staff;CustomerService,Active,,User
+t.thompson,Tom Thompson,Sales,True,2026-11-14,2026-09-13,False,Staff;Sales,Active,,User
+c.okafor,Charlie Okafor,Sales,True,2026-11-28,2026-09-15,False,Staff;Sales,Active,,User
+n.byrne,Noah Byrne,Depot Felixstowe,True,2026-11-15,2026-10-04,False,Staff;DepotFelixstowe,Active,,User
+l.wilson,Lily Wilson,Depot Southampton,True,2026-11-11,2026-09-27,False,Staff;DepotSouthampton,Active,,User
+l.mitchell,Laura Mitchell,HR,True,2026-11-12,2026-10-07,False,Staff;HR,Active,,User
+n.lee,Nadia Lee,Depot Southampton,True,2026-11-30,2026-10-19,False,Staff;DepotSouthampton,Active,,User
+l.jones,Leo Jones,Finance,True,2026-11-12,2026-10-31,False,Staff;Finance,Active,,User
+s.cooper,Sophie Cooper,Depot Felixstowe,True,2026-11-29,2026-10-08,False,Staff;DepotFelixstowe,Active,,User
+k.ward,Kwame Ward,Depot Southampton,True,2026-11-15,2026-11-23,False,Staff;DepotSouthampton,Active,,User
+g.carter,Grace Carter,Depot Bristol,True,2026-11-20,2026-10-22,False,Staff;DepotBristol,Active,,User
+a.carter,Amelia Carter,Sales,True,2026-11-16,2026-11-02,False,Staff;Sales,Active,,User
+b.nair,Ben Nair,HR,True,2026-11-17,2026-10-15,False,Staff;HR,Active,,User
+o.white,Olivia White,Depot Bristol,True,2026-11-28,2026-11-10,False,Staff;DepotBristol,Active,,User
+e.ahmed,Evie Ahmed,Operations,True,2026-11-16,2026-11-02,False,Staff;Operations,Active,,User
+l.harris,Leo Harris,IT,True,2026-11-27,2026-09-28,False,Staff;IT,Active,,User
+o.hart,Olivia Hart,Depot Southampton,True,2026-11-16,2026-11-18,False,Staff;DepotSouthampton,Active,,User
+n.jackson,Noah Jackson,Customer Service,True,2026-11-24,2026-11-01,False,Staff;CustomerService,Active,,User
+f.smith,Freya Smith,Sales,True,2026-11-30,2026-11-25,False,Staff;Sales,Active,,User
+a.hughes,Alfie Hughes,HR,True,2026-11-16,2026-11-08,False,Staff;HR,Active,,User
+a.mitchell,Ava Mitchell,Sales,True,2026-11-10,2026-09-19,False,Staff;Sales,Active,,User
+j.wright,Joshua Wright,Operations,True,2026-11-19,2026-09-06,False,Staff;Operations,Active,,User
+a.baker,Aisha Baker,IT,True,2026-11-23,2026-10-24,False,Staff;IT,Active,,User
+a.shaw,Ava Shaw,Sales,True,2026-11-29,2026-09-21,False,Staff;Sales,Active,,User
+e.robinson,Ethan Robinson,Depot Bristol,True,2026-11-23,2026-11-20,False,Staff;DepotBristol,Active,,User
+w.price,William Price,Operations,True,2026-11-11,2026-10-20,False,Staff;Operations,Active,,User
+w.hart,William Hart,HR,True,2026-11-18,2026-10-31,False,Staff;HR,Active,,User
+p.ahmed,Poppy Ahmed,Finance,True,2026-11-10,2026-11-01,False,Staff;Finance,Active,,User
+a.brown,Arthur Brown,Sales,True,2026-11-23,2026-09-27,False,Staff;Sales,Active,,User
+h.brown,Hannah Brown,Sales,True,2026-11-15,2026-11-23,False,Staff;Sales,Active,,User
+a.martin,Adam Martin,HR,True,2026-11-12,2026-09-06,False,Staff;HR,Leaving,2026-12-18,User
+a.robinson,Amelia Robinson,Customer Service,True,2026-11-15,2026-10-23,False,Staff;CustomerService,Active,,User
+a.bennett,Arthur Bennett,Finance,True,2026-11-21,2026-10-29,False,Staff;Finance,Active,,User
+i.wright,Ivy Wright,Operations,True,2026-11-19,2026-09-28,False,Staff;Operations,Active,,User
+a.wilson,Arthur Wilson,Sales,True,2026-11-10,2026-11-24,False,Staff;Sales,Active,,User
+b.byrne,Ben Byrne,Depot Bristol,True,2026-11-24,2026-10-27,False,Staff;DepotBristol,Active,,User
+e.murphy,Evie Murphy,Depot Felixstowe,True,2026-11-27,2026-09-26,False,Staff;DepotFelixstowe,Active,,User
+m.evans,Mia Evans,IT,True,2026-11-23,2026-10-19,False,Staff;IT,Active,,User
+g.byrne,George Byrne,IT,True,2026-11-21,2026-11-25,False,Staff;IT,Active,,User
+j.ahmed,Jack Ahmed,Customer Service,True,2026-11-23,2026-10-08,False,Staff;CustomerService,Active,,User
+e.baker,Ella Baker,Finance,True,2026-11-16,2026-11-20,False,Staff;Finance,Active,,User
+p.carter,Poppy Carter,IT,True,2026-11-27,2026-11-25,False,Staff;IT,Active,,User
+r.nair,Ruby Nair,Finance,True,2026-11-14,2026-09-17,False,Staff;Finance,Active,,User
+d.baker,Daniel Baker,Customer Service,True,2026-11-27,2026-11-22,False,Staff;CustomerService,Active,,User
+t.jones,Thomas Jones,Depot Bristol,True,2026-11-24,2026-11-03,False,Staff;DepotBristol,Active,,User
+h.wilson,Hannah Wilson,Sales,True,2026-11-29,2026-11-13,False,Staff;Sales,Active,,User
+h.thompson,Harry Thompson,Customer Service,True,2026-11-10,2026-09-26,False,Staff;CustomerService,Active,,User
+e.hart,Emily Hart,Customer Service,True,2026-11-13,2026-11-13,False,Staff;CustomerService,Active,,User
+a.hall,Amelia Hall,Finance,True,2026-11-27,2026-09-14,False,Staff;Finance,Active,,User
+l.edwards,Laura Edwards,Finance,True,2026-11-14,2026-10-25,False,Staff;Finance,Active,,User
+r.brown,Ryan Brown,Operations,True,2026-11-16,2026-11-04,False,Staff;Operations,Active,,User
+t.hughes,Thomas Hughes,Depot Southampton,True,2026-11-20,2026-10-05,False,Staff;DepotSouthampton,Active,,User
+j.martin,James Martin,Sales,True,2026-11-30,2026-09-20,False,Staff;Sales,Active,,User
+m.baker,Megan Baker,Depot Bristol,True,2026-11-17,2026-10-06,False,Staff;DepotBristol,Active,,User
+h.walker,Henry Walker,Depot Felixstowe,True,2026-11-23,2026-11-12,False,Staff;DepotFelixstowe,Active,,User
+w.khan,William Khan,Depot Felixstowe,True,2026-11-26,2026-09-21,False,Staff;DepotFelixstowe,Active,,User
+e.evans,Ethan Evans,Depot Bristol,True,2026-11-20,2026-09-08,False,Staff;DepotBristol,Active,,User
+l.okafor,Leo Okafor,Customer Service,True,2026-11-19,2026-10-28,False,Staff;CustomerService,Active,,User
+j.ward,Jack Ward,Finance,True,2026-11-19,2026-11-13,False,Staff;Finance,Active,,User
+c.robinson,Charlie Robinson,Depot Bristol,True,2026-11-26,2026-09-06,False,Staff;DepotBristol,Active,,User
+a.wood,Arthur Wood,Depot Felixstowe,True,2026-11-18,2026-11-10,False,Staff;DepotFelixstowe,Active,,User
+f.wright,Freya Wright,Sales,True,2026-11-12,2026-10-03,False,Staff;Sales,Active,,User
+n.wilson,Nadia Wilson,Depot Southampton,True,2026-11-20,2026-09-25,False,Staff;DepotSouthampton,Active,,User
+i.wilson,Isla Wilson,Operations,True,2026-11-17,2026-09-11,False,Staff;Operations,Active,,User
+g.wood,George Wood,Finance,True,2026-11-15,2026-11-15,False,Staff;Finance,Active,,User
+k.wright,Kwame Wright,Operations,True,2026-11-19,2026-09-25,False,Staff;Operations,Active,,User
+m.cooper,Megan Cooper,Depot Bristol,True,2026-11-13,2026-10-21,False,Staff;DepotBristol,Active,,User
+a.osei,Adam Osei,Depot Bristol,True,2026-11-28,2026-11-01,False,Staff;DepotBristol,Active,,User
+j.harris,Jacob Harris,Finance,True,2026-11-13,2026-09-26,False,Staff;Finance,Active,,User
+l.wood,Laura Wood,HR,True,2026-11-10,2026-11-25,False,Staff;HR,Active,,User
+r.ahmed,Ruby Ahmed,Operations,True,2026-11-27,2026-09-23,False,Staff;Operations,Active,,User
+r.harris,Rachel Harris,Operations,True,2026-11-12,2026-09-26,False,Staff;Operations,Active,,User
+a.smith,Aisha Smith,Depot Felixstowe,True,2026-11-17,2026-10-02,False,Staff;DepotFelixstowe,Active,,User
+i.taylor,Isla Taylor,Depot Southampton,True,2026-11-21,2026-10-28,False,Staff;DepotSouthampton,Active,,User
+j.khan,James Khan,Depot Bristol,True,2026-11-17,2026-09-24,False,Staff;DepotBristol,Active,,User
+g.harris,Grace Harris,Depot Southampton,True,2026-11-26,2026-10-25,False,Staff;DepotSouthampton,Active,,User
+e.williams,Emily Williams,Depot Southampton,True,2026-11-11,2026-11-01,False,Staff;DepotSouthampton,Active,,User
+e.edwards,Ella Edwards,Depot Felixstowe,True,2026-11-27,2026-10-13,False,Staff;DepotFelixstowe,Active,,User
+t.baker,Tom Baker,Depot Southampton,True,2026-11-30,2026-11-19,False,Staff;DepotSouthampton,Active,,User
+a.wright,Adam Wright,Depot Felixstowe,True,2026-11-23,2026-11-16,False,Staff;DepotFelixstowe,Active,,User
+j.wood,Jacob Wood,Depot Felixstowe,True,2026-11-16,2026-10-01,False,Staff;DepotFelixstowe,Active,,User
+g.shaw,Grace Shaw,Depot Southampton,True,2026-11-13,2026-10-12,False,Staff;DepotSouthampton,Active,,User
+g.morris,Grace Morris,Depot Southampton,True,2026-11-12,2026-09-07,False,Staff;DepotSouthampton,Active,,User
+p.patel,Poppy Patel,Depot Bristol,True,2026-11-14,2026-09-13,False,Staff;DepotBristol,Active,,User
+r.lewis,Ruby Lewis,Depot Felixstowe,True,2026-11-26,2026-11-25,False,Staff;DepotFelixstowe,Active,,User
+h.moore,Harry Moore,Customer Service,True,2026-11-26,2026-10-14,False,Staff;CustomerService,Active,,User
+i.white,Isla White,Sales,True,2026-11-13,2026-10-13,False,Staff;Sales,Active,,User
+e.ward,Evie Ward,HR,True,2026-11-23,2026-09-29,False,Staff;HR,Active,,User
+h.scott,Hannah Scott,Depot Felixstowe,True,2026-11-11,2026-09-29,False,Staff;DepotFelixstowe,Active,,User
+j.byrne,Joshua Byrne,Sales,True,2026-11-11,2026-10-21,False,Staff;Sales,Active,,User
+k.baker,Kwame Baker,Depot Felixstowe,True,2026-11-27,2026-09-07,False,Staff;DepotFelixstowe,Active,,User
+b.brown,Ben Brown,Operations,True,2026-11-27,2026-11-14,False,Staff;Operations,Active,,User
+e.brown,Emily Brown,Operations,True,2026-11-16,2026-11-12,False,Staff;Operations,Active,,User
+a.price,Alfie Price,Sales,True,2026-11-19,2026-11-01,False,Staff;Sales,Active,,User
+s.williams,Sophie Williams,Depot Southampton,True,2026-11-19,2026-10-03,False,Staff;DepotSouthampton,Active,,User
+o.shaw,Olivia Shaw,Finance,True,2026-11-22,2026-10-10,False,Staff;Finance,Active,,User
+i.hughes,Isla Hughes,Finance,True,2026-11-17,2026-10-25,False,Staff;Finance,Active,,User
+a.byrne,Amelia Byrne,Depot Bristol,True,2026-11-25,2026-10-17,False,Staff;DepotBristol,Active,,User
+a.thompson,Adam Thompson,Customer Service,True,2026-11-16,2026-09-30,False,Staff;CustomerService,Active,,User
+j.clarke,Joshua Clarke,IT,True,2026-11-27,2026-11-07,False,Staff;IT,Active,,User
+e.white,Ethan White,Sales,True,2026-11-16,2026-11-15,False,Staff;Sales,Active,,User
+j.turner,Jacob Turner,HR,True,2026-11-26,2026-09-13,False,Staff;HR,Active,,User
+l.thompson,Leo Thompson,HR,True,2026-11-17,2026-09-27,False,Staff;HR,Active,,User
+t.nair,Tom Nair,Operations,True,2026-11-28,2026-11-18,False,Staff;Operations,Active,,User
+l.wright,Leo Wright,Depot Bristol,True,2026-11-24,2026-09-17,False,Staff;DepotBristol,Active,,User
+s.edwards,Samuel Edwards,Sales,True,2026-11-20,2026-09-12,False,Staff;Sales,Active,,User
+a.reid,Adam Reid,IT,True,2026-11-10,2026-11-15,False,Staff;IT,Active,,User
+p.turner,Poppy Turner,Operations,True,2026-11-30,2026-09-30,False,Staff;Operations,Active,,User
+l.shaw,Leo Shaw,Depot Southampton,True,2026-11-29,2026-11-12,False,Staff;DepotSouthampton,Active,,User
+z.hill,Zara Hill,Operations,True,2026-11-30,2026-11-23,False,Staff;Operations,Active,,User
+t.jackson,Tom Jackson,Sales,True,2026-11-16,2026-10-02,False,Staff;Sales,Active,,User
+j.smith,Jack Smith,IT,True,2026-11-24,2026-09-25,False,Staff;IT,Active,,User
+t.osei,Thomas Osei,Depot Southampton,True,2026-11-22,2026-11-23,False,Staff;DepotSouthampton,Active,,User
+a.moore,Alfie Moore,HR,True,2026-11-13,2026-10-06,False,Staff;HR,Active,,User
+s.wood,Sophie Wood,Operations,True,2026-11-14,2026-09-21,False,Staff;Operations,Active,,User
+h.okafor,Henry Okafor,Depot Felixstowe,True,2026-11-26,2026-10-24,False,Staff;DepotFelixstowe,Active,,User
+e.patel,Ethan Patel,Customer Service,True,2026-11-25,2026-09-26,False,Staff;CustomerService,Active,,User
+e.lee,Emily Lee,Customer Service,True,2026-11-22,2026-11-09,False,Staff;CustomerService,Active,,User
+b.hughes,Ben Hughes,Depot Southampton,True,2026-11-10,2026-11-21,False,Staff;DepotSouthampton,Active,,User
+l.byrne,Lewis Byrne,HR,True,2026-11-25,2026-09-08,False,Staff;HR,Active,,User
+d.morgan,Dylan Morgan,Sales,True,2026-11-22,2026-06-01,False,Staff;Sales,Left,2026-09-30,User
+c.foster,Chloe Foster,Finance,True,2026-10-14,2026-06-01,False,Staff;Finance,Left,2026-10-16,User
+m.ellis,Marcus Ellis,Operations,True,2026-08-27,2026-06-01,False,Staff;Operations,Left,2026-08-28,User
+j.hayes,Jade Hayes,HR,True,2026-11-05,2026-06-01,False,Staff;HR,Left,2026-11-06,User
+p.grant,Paul Grant,Sales,False,2026-05-20,2026-03-01,False,Staff;Sales,Left,2026-07-31,User
+l.moss,Lucy Moss,Operations,False,2026-05-20,2026-03-01,False,Staff;Operations,Left,2026-05-29,User
+temp.driver2,Temporary Driver 2,Depot Bristol,True,2026-06-12,2025-11-02,False,Staff;DepotBristol,Active,,User
+c.contractor,Contractor Account,IT,True,2026-07-30,2025-11-02,False,Staff;IT,Active,,User
+training01,Training Room PC,HR,True,2026-03-03,2025-11-02,True,Staff;HR,Active,,User
+svc_backup,Backup service,IT,True,2026-11-30,2023-02-14,True,Service Accounts;Domain Admins;Backup Operators,n/a,,Service
+svc_tms,TMS service,IT,True,2026-11-30,2025-01-09,True,Service Accounts,n/a,,Service
+svc_scan,Scanner service,IT,True,2026-11-29,2026-09-01,False,Service Accounts,n/a,,Service
+old.admin,Old admin account,IT,True,2025-12-01,2022-07-19,True,Domain Admins,n/a,,User
